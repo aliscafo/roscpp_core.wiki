@@ -14,7 +14,7 @@ Issue на github: [Rostime: issue #425](https://github.com/ros/ros_comm/issues/
 
 Соответственно, данные поля могут принимать лишь неотрицательные значения.
 
-Класс **ros::Duration** наследуется от класса **ros::DurationBase**, который также имеет два поля, которые, как мы видим, могут быть отрицательными:
+Класс **ros::Duration** наследуется от класса **ros::DurationBase**, также имеющий два поля, которые, как мы видим, могут быть отрицательными:
   
     int32_t sec;
     int32_t nsec;
@@ -47,3 +47,5 @@ Issue на github: [Rostime: issue #425](https://github.com/ros/ros_comm/issues/
 * Также добавлены условия в **T DurationBase<T>::operator+(const T &rhs) const** и **T DurationBase<T>::operator-(const T &rhs) const**.
 
 > ros/time.h
+
+* Функция **T& fromSec(double t)** преобразует значение double в **ros::Time**. В самом начале проверяется, что аргумент соответствует типу int64_t.
