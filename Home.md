@@ -68,11 +68,11 @@ Issue на github: [Rostime: issue #425](https://github.com/ros/ros_comm/issues/
 
 Чтобы собрать проект, достаточно запустить утилиту make с целью test в папке rostime:
 
-    make test
+    $ make test
 
 При этом должна быть установалена библиотека boost:
 
-    sudo apt-get install libboost-all-dev
+    $ sudo apt-get install libboost-all-dev
 
 Проект может собираться и без дополнительного скачивания ROS (были добавлены необходимые для сборки файлы include/ros/{macros, exception, platform}.h). 
 
