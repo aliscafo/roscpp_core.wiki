@@ -64,13 +64,13 @@ Issue на github: [Rostime: issue #425](https://github.com/ros/ros_comm/issues/
 
 Текущий репозиторий является fork-копией репозитория [ros/roscpp_core](https://github.com/ros/roscpp_core).
 Ветка, в которой велись исправления, - fix-overflow.
-Чтобы увидеть исправления, можно нажать [Compare](https://github.com/ros/roscpp_core/compare/kinetic-devel...aliscafo:fix-overflow). 
+Чтобы увидеть добавленные исправления, можно нажать [Compare](https://github.com/ros/roscpp_core/compare/kinetic-devel...aliscafo:fix-overflow). 
 
 Чтобы собрать проект, достаточно запустить утилиту make с целью test в папке rostime:
 
     $ make test
 
-При этом должна быть установалена библиотека boost:
+При этом должна быть установлена библиотека boost:
 
     $ sudo apt-get install libboost-all-dev
 
