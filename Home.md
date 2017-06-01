@@ -31,11 +31,15 @@ Issue на github: [Rostime: issue #425](https://github.com/ros/ros_comm/issues/
 
 * Кроссплатформенная функция **void ros_walltime(uint32_t& sec, uint32_t& nsec)** записывает в переменные sec/nsec текущее время, принимая за точку отсчёта 0 часов 1 января 1970 года. Бросает исключение, если полученное с помощью встроенных функций значение времени либо превышает максимальное значение UINT_MAX, либо отрицательно.  
 
-* Метод **Time::fromBoost(const boost::posix_time::time_duration& d)** 
+* Метод **Time Time::fromBoost(const boost::posix_time::time_duration& d)** конвертирует значения из **boost::posix_time::time_duration** в **ros::Time**. Бросает исключение в случае переполнения total_seconds().
 
 
 > impl/time.h
 
+* В **D TimeBase<T, D>::operator-(const T &rhs)** добавлена проверка на соответствие значению int32_t.   
+
 > impl/duration.h
+
+* 
 
 > ros/time.h
